@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/Project-九环互联业务系统-blue?style=for-the-badge" alt="Jiuhuan IC Business System">
 </p>
 
-*备注：本系统由A版（https://github.com/rzylife/Runzhi-Cloud-Business-System）、B版（https://github.com/rzylife/Jiuhuan-IC-Business-System）迭代至本版，A、B版均为 rzylife 所写。*
+*备注：本系统由A版（rzylife/Runzhi-Cloud-Business-System）、B版（rzylife/Jiuhuan-IC-Business-System）迭代至本版。*
 
 > 🧱 本项目使用 PHP 搭建完成
 
