@@ -14,7 +14,7 @@
 > 备注：本项目由A版（rzylife/Runzhi-Cloud-Business-System）、B版（rzylife/Jiuhuan-IC-Business-System）迭代至本版。(均开源在github平台）
 > 本项目使用 PHP 搭建完成
 
-💡 温馨提醒：若安装程序未能连接数据库，请修改 `db.php` 的数据库连接部分信息。
+💡 温馨提醒：若安装程序未能连接数据库，请修改 `config.php` 的数据库连接部分信息。
 
 ---
 
@@ -24,6 +24,7 @@
 宝塔面板命令行：（请先安装git）
 git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 
+下载后请使用Nignx+PHP（7.4）+MySQL（5.7）
 
 ## 开源理念与使用原则
 
