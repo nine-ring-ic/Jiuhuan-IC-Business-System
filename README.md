@@ -9,7 +9,7 @@
 
 [快速上手](#快速上手) · [授权说明](#开源理念与使用原则) · [部署配置](#部署附加说明) · [禁止行为](#版权声明与禁止行为) · [联系我们](#致社区用户)
 
-> 备注：本系统由A版（https://github.com/rzylife/Runzhi-Cloud-Business-System）、B版（https://github.com/rzylife/Jiuhuan-IC-Business-System）迭代至本版，A、B版均为 rzylife 所写。
+> 备注：本项目由A版（rzylife/Runzhi-Cloud-Business-System）、B版（rzylife/Jiuhuan-IC-Business-System）迭代至本版。(均开源在github平台）
 > 本项目使用 PHP 搭建完成
 
 💡 温馨提醒：若安装程序未能连接数据库，请修改 `db.php` 的数据库连接部分信息。
