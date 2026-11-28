@@ -1,4 +1,4 @@
-```
+
 <img width="1792" height="1792" alt="九环互联工作室" src="https://github.com/user-attachments/assets/2a25837c-1402-4b13-a545-288ba8d7410f" />
 
 
@@ -17,25 +17,25 @@
 ---
 
 ## 快速上手
-```bash
+bash
 # 拉取代码
 git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git
 cd Jiuhuan-IC-Business-System
-```
+
 
 > 
 > 服务器部署推荐浅克隆（速度更快，不下载历史版本）
 
-```
+
 git clone --depth=1 https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git
-```
+
 
 > 
 > 宝塔直接拉到网站根目录（当前目录直接放入代码）
 
-```
+
 git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
-```
+
 
 ## 开源理念与使用原则
 
@@ -53,7 +53,6 @@ git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 - 防伪标识与数字水印：用于识别合法部署实例，打击盗版分发
 - 在线验证接口：支持通过官方防伪平台查询授权状态
 
-> 
 > 防伪平台地址：[https://jiuhuanicyewu.mysxl.cn/](https://jiuhuanicyewu.mysxl.cn/)
 
 ⚠️ **重要警告**
@@ -110,4 +109,3 @@ Nginx 伪静态配置：宝塔面板伪静态管理中选择 Thinkphp 规则
 —— 九环互联工作室<br>
 2026 年 11 月
 </p>
-```
