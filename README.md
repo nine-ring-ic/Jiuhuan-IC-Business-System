@@ -4,6 +4,8 @@
 
 # Jiuhuan-IC-Business-System
 **九环互联业务系统｜PHP开源有限授权业务管理平台**
+---
+**Windows版本*
 
 <img width="1675" height="1675" alt="九环互联业务系统" src="https://github.com/user-attachments/assets/a23bb3a3-2fb4-4234-9f96-8da0f3afcd38" />
 
@@ -17,29 +19,15 @@
 ---
 
 ## 快速上手
-bash
-# 拉取代码
-git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git
-cd Jiuhuan-IC-Business-System
+在https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System/releases 中寻找最新版本，并托管至Nginx平台。
 
-
-> 
-> 服务器部署推荐浅克隆（速度更快，不下载历史版本）
-
-
-git clone --depth=1 https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git
-
-
-> 
-> 宝塔直接拉到网站根目录（当前目录直接放入代码）
-
-
+宝塔面板命令行：（请先安装git）
 git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 
 
 ## 开源理念与使用原则
 
-本系统由九环互联（Jiuhuan IC）团队研发并以开源形式发布，旨在推动技术透明化、促进开发者社区协作、降低中小企业信息化门槛。我们鼓励用户在遵守本声明的前提下，对系统进行学习、测试、非商业性研究及合规的二次开发。
+本系统由九环互联（Jiuhuan IC）工作室研发并以开源形式发布，旨在推动技术透明化、促进开发者社区协作、降低中小企业信息化门槛。我们鼓励用户在遵守本声明的前提下，对系统进行学习、测试、非商业性研究及合规的二次开发。
 
 本项目采用 **有限开源** 模式：
 基础功能模块开放源码，核心业务逻辑与安全机制保留技术保护措施。此举并非限制合理使用，而是为防止恶意篡改、非法转售、品牌冒用及安全漏洞滥用，从而保障广大用户与合作伙伴的合法权益。
@@ -53,7 +41,7 @@ git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 - 防伪标识与数字水印：用于识别合法部署实例，打击盗版分发
 - 在线验证接口：支持通过官方防伪平台查询授权状态
 
-> 防伪平台地址：[https://jiuhuanicyewu.mysxl.cn/](https://jiuhuanicyewu.mysxl.cn/)
+> 防伪平台查询地址：[https://jiuhuanicyewu.mysxl.cn/]
 
 ⚠️ **重要警告**
 绕过、删除或篡改上述保护机制的行为，将被视为对本系统知识产权的侵犯，项目方有权终止技术支持并追究相关责任。
@@ -68,7 +56,7 @@ git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 - 安全加固：私有化部署、数据库加密、操作日志审计、防刷机制
 - 运维支持：长期技术咨询、紧急故障响应、版本迭代升级
 
-📮 技术指导邮箱：`jhyw@suyunic.com`
+📮 技术指导邮箱：`juhlyw@suyunic.com`
 如需解锁更多高级功能，请在九环互联业务系统管理中心购买授权，购买成功同步至授权中心。
 
 ## 版权声明与禁止行为
@@ -99,9 +87,9 @@ git clone https://github.com/nine-ring-ic/Jiuhuan-IC-Business-System.git .
 开源建立在尊重、合规与共建之上。
 如有疑问，或希望成为官方认证合作伙伴，请加入 QQ 群：`1002741441`
 
-## 部署附加说明
+## 宝塔面板伪静态部署附加说明
 
-Nginx 伪静态配置：宝塔面板伪静态管理中选择 Thinkphp 规则
+宝塔Nginx 伪静态配置：面板中伪静态管理中选择 Thinkphp 规则
 
 ---
 
