@@ -5,13 +5,9 @@
 <img src="https://img.shields.io/badge/Project-九环互联业务系统-blue?style=for-the-badge" alt="Jiuhuan IC Business System">
 </p>
 
-*备注：本系统由A版（rzylife/Runzhi-Cloud-Business-System）、B版（rzylife/Jiuhuan-IC-Business-System）迭代至本版。*
+*备注：本系统由A版（rzylife/Runzhi-Cloud-Business-System）、B版（rzylife/Jiuhuan-IC-Business-System）迭代至本版。并且分为Linux与Windows版本，请注意区分。*
 
 > 🧱 本项目使用 PHP 搭建完成
-
-💡 **温馨提醒**：若安装程序未能连接数据库，请修改 `db.php` 的数据库连接部分信息。
-
----
 
 ## 📖 目录
 - [一、开源理念与使用原则](#一开源理念与使用原则)
@@ -20,8 +16,6 @@
 - [四、版权声明与禁止行为](#四版权声明与禁止行为)
 - [五、责任声明与法律追责](#五责任声明与法律追责)
 - [六、致社区用户](#六致社区用户)
-- [📌 部署附加说明](#📌-部署附加说明)
-
 ---
 
 ## 一、开源理念与使用原则
@@ -91,19 +85,6 @@
 
 如有疑问，或希望成为官方认证合作伙伴，请加入 QQ 群：
 > QQ 群：`1002741441`
-
 ---
-
-<details>
-<summary>📌 部署附加说明（点击展开）</summary>
-
-Nginx 伪静态配置：
-> 宝塔面板伪静态管理中选择 Thinkphp 规则
-
-</details>
-
-<p align="right">
-—— 九环互联工作室<br>
 2026 年 11 月
-</p>
 本文件最终解释权归九环互联工作室所属
